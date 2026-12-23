@@ -2,7 +2,7 @@
  * Project: MicroSnap Builder
  * Description: Handles the dynamic rendering of slides , manages playback controls, animation triggers, and slide navigation.
  * Author: Dominique Thomas (github.com/dominique-thomas)
- * License: Shared publicly for demonstration purposes only. Reuse or redistribution not permitted without permission.
+ * Usage: Publicly accessible for demonstration and educational reference. Viewing is permitted; reuse, modification, or redistribution requires prior written permission.
  */
 window.previewScript = `let slidesContainer=document.getElementById("slides");let slides=document.querySelectorAll(".slide");let counter=document.getElementById("slideCounter");let progressBar=document.getElementById("progressBar");let deck=document.querySelector(".deck-container");let navArrows=document.querySelector(".nav-arrows");let isTransitioning=!1;let arrowTimeout;let current=0;let autoplay=!1;let autoplayInterval;let loop=!1;let startX=0;let endX=0;let isSingleSlide=!1;let duration=6000;const swipeThreshold=40;function showArrows(){clearTimeout(arrowTimeout);navArrows.style.opacity="1";arrowTimeout=setTimeout(()=>{navArrows.style.opacity="0"},1500)}
 function animateProgress(){progressBar.style.transition="none";progressBar.style.width="0%";void progressBar.offsetWidth;progressBar.style.transition="width "+duration+"ms linear";progressBar.style.width="100%"}

@@ -2,7 +2,7 @@
  * Project: MicroSnap Builder
  * Description: Main application logic handling state, user interactions, JSON data parsing, live preview rendering, and export functions.
  * Author: Dominique Thomas (github.com/dominique-thomas)
- * License: Shared publicly for demonstration purposes only. Reuse or redistribution not permitted without permission.
+ * Usage: Publicly accessible for demonstration and educational reference. Viewing is permitted; reuse, modification, or redistribution requires prior written permission.
  */
 //----------------------------------
 //  Global Variables
